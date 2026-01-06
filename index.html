@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цифровой помощник учителя русского языка и литературы</title>
+    <style>
+        :root {
+            --main-blue: #0056b3;
+            --light-blue: #e7f1ff;
+            --accent-cyan: #00d2ff;
+            --text-dark: #1a2a3a;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            background-color: #f0f5fa;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--white) 0%, #f8fbff 100%);
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            border-bottom: 4px solid var(--main-blue);
+        }
+
+        .logo {
+            max-width: 300px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .hero-text {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            color: var(--main-blue);
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+        }
+
+        /* Красивые фигуры (карточки) */
+        .card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 86, 179, 0.08);
+            border-left: 8px solid var(--main-blue);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-blue {
+            background: linear-gradient(135deg, var(--main-blue) 0%, #003d82 100%);
+            color: var(--white);
+            border-left: none;
+        }
+
+        .card-blue h2 {
+            color: var(--white);
+        }
+
+        h2 {
+            color: var(--main-blue);
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 12px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--main-blue);
+            font-weight: bold;
+        }
+
+        .card-blue li::before {
+            color: var(--accent-cyan);
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 18px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 30px;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #1ebe57;
+            transform: scale(1.05);
+        }
+
+        .footer-note {
+            text-align: center;
+            font-weight: bold;
+            color: var(--main-blue);
+            margin-top: 40px;
+            font-size: 1.1rem;
+        }
+
+        .divider {
+            text-align: center;
+            margin: 20px 0;
+            color: #ccc;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 1.6rem; }
+            .logo { max-width: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="GotovyeKSP.kz" class="logo">
+    <h1>Цифровой помощник учителя русского языка и литературы</h1>
+    <p class="subtitle">Урок “под ключ”: от цели до рефлексии</p>
+    
+    <a href="https://wa.me/77073253292?text=Здравствуйте!%20Хочу%20заказать%20КСП" class="whatsapp-btn">
+        Связаться в WhatsApp
+    </a>
+</header>
+
+<div class="container">
+    
+    <div class="card">
+        <p>Разрабатываем КСП по русскому языку и литературе для школ с нерусским языком обучения (2–11 классы, Казахстан) по Вашему КТП. Также есть готовые КСП.</p>
+        <p><strong>Вы — учитель, у которого каждая минута на счету?</strong><br>
+        Мы сделали всё, чтобы подготовка к уроку стала лёгкой, быстрой и результативной.</p>
+    </div>
+
+    <div class="card">
+        <h2>🔹 Что вы получаете?</h2>
+        <ul>
+            <li>Краткосрочные планы (КСП), полностью соответствующие целям урока по 130, 382 приказу</li>
+            <li>Разработки для 2–11 классов (русский язык и литература) с применением ИИ, привитием ценностей «Адал азамат»</li>
+            <li>Дифференцированные задания для разных уровней учеников</li>
+            <li>Чёткие дескрипторы и критериальное оценивание</li>
+            <li>Физминутки, рефлексия, мозговые штурмы</li>
+            <li>Современные педагогические приёмы, адаптированные под РЯ2</li>
+            <li>Раздаточные материалы и карточки — всё готово к печати</li>
+        </ul>
+    </div>
+
+    <div class="card card-blue">
+        <h2>🤖 Современно и эффективно</h2>
+        <ul>
+            <li>В каждом КСП предусмотрено применение ИИ</li>
+            <li>Задания логично выстроены и ведут к достижению цели урока</li>
+            <li>Подходит как для повседневных занятий, так и для проверок/открытых уроков</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>📊 Бонус к каждому КСП</h2>
+        <p><strong>🎁 Готовая презентация:</strong></p>
+        <ul>
+            <li>с активными ссылками, интерактивными играми</li>
+            <li>при необходимости — с видеоматериалами</li>
+            <li>с дескрипторами для удобства учителя и учеников</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🎥 Дополнительные услуги</h2>
+        <p>💡 По запросу и за дополнительную плату:</p>
+        <ul>
+            <li>задания для учащихся с ООП (инклюзия)</li>
+            <li>качественная генерация ИИ видео и фото по теме урока</li>
+            <li>помощь в подготовке и проведении идеального открытого урока</li>
+        </ul>
+        <p><small>(все наглядности, логика, структура — цена уточняется у администратора)</small></p>
+    </div>
+
+    <p class="footer-note">📌 Экономьте время. Повышайте качество. Работайте с удовольствием.</p>
+    <p style="text-align: center;">Готовые КСП — ваш надёжный помощник в современном уроке.</p>
+
+</div>
+
+</body>
+</html>
